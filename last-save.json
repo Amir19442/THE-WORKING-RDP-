@@ -1,0 +1,28 @@
+{
+  "saved_at": "2026-12-28 21:28:37Z",
+  "run_id": "52389331100",
+  "host": "runnervm8z2it",
+  "user": "runneradmin",
+  "files": 33,
+  "source_bytes": 21545,
+  "payload": "encrypted",
+  "parts": [
+    "profile.enc"
+  ],
+  "payload_mb": 0.0,
+  "profile_root": "C:\\Users\\runneradmin",
+  "root_items": [
+    "Desktop",
+    "Documents",
+    "Downloads",
+    "Pictures",
+    "Videos",
+    "Music",
+    "Favorites",
+    "Links",
+    "Contacts",
+    "Saved Games",
+    "AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs"
+  ],
+  "extra_paths": []
+}
